@@ -1,0 +1,538 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ffe3ed">
+
+  <title>A Date With Nandu ❤️</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Floating background decorations -->
+  <div class="ambient" aria-hidden="true">
+    <span>♡</span>
+    <span>✦</span>
+    <span>🦋</span>
+    <span>♡</span>
+    <span>✧</span>
+    <span>🌷</span>
+  </div>
+
+  <!-- Background music -->
+  <audio id="backgroundMusic" src="SSS1" loop preload="none"></audio>
+
+  <button
+    class="music-toggle"
+    id="musicToggle"
+    type="button"
+    aria-label="Play background music"
+    title="Play / pause music">
+    ♫
+  </button>
+
+  <main class="app-shell">
+
+    <!-- PAGE 1: LOADING -->
+    <section class="page active loading-page" data-page="1">
+
+      <div class="kitty-art hero-kitty" aria-hidden="true">
+        🐱💕
+      </div>
+
+      <div class="glass-card loading-card">
+
+        <div class="eyebrow">
+          A little surprise is on its way
+        </div>
+
+        <h1>
+          Something cute is<br>
+          loading for you...
+        </h1>
+
+        <div class="emoji-loader" aria-label="Loading">
+          <span>💕</span>
+          <span>🧸</span>
+          <span>🌷</span>
+          <span>🦋</span>
+          <span>✨</span>
+          <span>💗</span>
+        </div>
+
+        <div class="progress-track">
+          <div class="progress-fill"></div>
+        </div>
+
+        <p class="muted">
+          Made with a little extra love ❤️
+        </p>
+
+      </div>
+    </section>
+
+
+    <!-- PAGE 2: INTRODUCTION -->
+    <section class="page" data-page="2">
+
+      <div class="glass-card intro-card">
+
+        <div class="kitty-art couple-kitty" aria-hidden="true">
+          🐱💗🐱
+        </div>
+
+        <div class="eyebrow">
+          A tiny game, a lovely surprise
+        </div>
+
+        <h1>Hey Pretty Girl! 💗</h1>
+
+        <p class="lead">
+          I have a little game for you.
+          But there's a catch...
+          you have to answer honestly!
+        </p>
+
+        <p class="question-small">
+          Ready to discover your surprise?
+        </p>
+
+        <button class="primary-btn pulse" data-next="3">
+          LET'S START ❤️
+        </button>
+
+      </div>
+    </section>
+
+
+    <!-- PAGE 3: FAVOURITE COLOUR -->
+    <section class="page" data-page="3">
+
+      <div class="glass-card">
+
+        <div class="kitty-art small-kitty" aria-hidden="true">
+          😽
+        </div>
+
+        <div class="eyebrow">
+          Chapter 01 · The little details
+        </div>
+
+        <h1>
+          Let's start with something simple...
+        </h1>
+
+        <h2>
+          What's your favourite colour, pretty girl? 💕
+        </h2>
+
+        <div class="colour-grid" id="colourGrid">
+
+          <button class="colour-option" data-colour="Baby Pink">
+            <i style="--swatch:#f6b8cc"></i>
+            Baby Pink
+          </button>
+
+          <button class="colour-option" data-colour="Red">
+            <i style="--swatch:#df3558"></i>
+            Red
+          </button>
+
+          <button class="colour-option" data-colour="Lavender">
+            <i style="--swatch:#c9b6ef"></i>
+            Lavender
+          </button>
+
+          <button class="colour-option" data-colour="Black">
+            <i style="--swatch:#292631"></i>
+            Black
+          </button>
+
+          <button class="colour-option" data-colour="White">
+            <i style="--swatch:#fff;border:1px solid #ddd"></i>
+            White
+          </button>
+
+          <button class="colour-option" data-colour="Blue">
+            <i style="--swatch:#7db8ee"></i>
+            Blue
+          </button>
+
+          <button class="colour-option" data-colour="Purple">
+            <i style="--swatch:#9164c8"></i>
+            Purple
+          </button>
+
+          <button class="colour-option" data-colour="Green">
+            <i style="--swatch:#83c99b"></i>
+            Green
+          </button>
+
+          <button class="colour-option other-option" data-colour="Other">
+            <i style="--swatch:linear-gradient(135deg,#f5a7c6,#a78bfa,#8ed8b0)"></i>
+            Other
+          </button>
+
+        </div>
+
+        <input
+          class="text-input hidden"
+          id="otherColour"
+          maxlength="40"
+          placeholder="Type your favourite colour..."
+        >
+
+        <div class="actions">
+
+          <button class="back-btn" data-back="2">
+            ← Back
+          </button>
+
+          <button class="primary-btn" id="colourNext">
+            NEXT 💗
+          </button>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- PAGE 4: DATE LOCATION -->
+    <section class="page" data-page="4">
+
+      <div class="glass-card">
+
+        <div class="kitty-art small-kitty" aria-hidden="true">
+          🐈💕
+        </div>
+
+        <div class="eyebrow">
+          Chapter 02 · A place for us
+        </div>
+
+        <h1>
+          Imagine a perfect day with him...
+        </h1>
+
+        <h2>
+          Where in Bangalore would you love to go on a date with Nandu? 🥹
+        </h2>
+
+        <input
+          class="text-input"
+          id="locationInput"
+          maxlength="120"
+          placeholder="Tell us your dream date destination..."
+        >
+
+        <p class="hint">
+          Or pick a little idea:
+        </p>
+
+        <div class="chips">
+
+          <button class="chip" data-place="Cubbon Park 🌳">
+            Cubbon Park 🌳
+          </button>
+
+          <button class="chip" data-place="Lalbagh 🌷">
+            Lalbagh 🌷
+          </button>
+
+          <button class="chip" data-place="Church Street ✨">
+            Church Street ✨
+          </button>
+
+          <button class="chip" data-place="MG Road ❤️">
+            MG Road ❤️
+          </button>
+
+          <button class="chip" data-place="A cozy cafe ☕">
+            A cozy cafe ☕
+          </button>
+
+          <button class="chip" data-place="Somewhere romantic 🌙">
+            Somewhere romantic 🌙
+          </button>
+
+        </div>
+
+        <div class="actions">
+
+          <button class="back-btn" data-back="3">
+            ← Back
+          </button>
+
+          <button class="primary-btn" id="locationNext">
+            NEXT, MY LOVE 💌
+          </button>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- PAGE 5: DATE AVAILABILITY -->
+    <section class="page" data-page="5">
+
+      <div class="glass-card">
+
+        <div class="kitty-art small-kitty" aria-hidden="true">
+          🐱📅
+        </div>
+
+        <div class="eyebrow">
+          Chapter 03 · Save us a date
+        </div>
+
+        <h1>
+          Now comes the important question...
+        </h1>
+
+        <h2>
+          When are you free for our little date? 🥰
+        </h2>
+
+        <input
+          class="text-input"
+          id="dateInput"
+          maxlength="100"
+          placeholder="Tell us the day and date you're free..."
+        >
+
+        <p class="hint">
+          For example: "Sunday evening" or "Next Saturday"
+        </p>
+
+        <div class="actions">
+
+          <button class="back-btn" data-back="4">
+            ← Back
+          </button>
+
+          <button class="primary-btn" id="dateNext">
+            ONE MORE QUESTION 💗
+          </button>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- PAGE 6: DANCING PREFERENCE -->
+    <section class="page" data-page="6">
+
+      <div class="glass-card">
+
+        <div class="kitty-art small-kitty" aria-hidden="true">
+          😻🎵
+        </div>
+
+        <div class="eyebrow">
+          Chapter 04 · Set the mood
+        </div>
+
+        <h1>
+          Let's make the night unforgettable!
+        </h1>
+
+        <h2>
+          Would you rather dance with your boyfriend at...
+        </h2>
+
+        <div class="dance-options">
+
+          <button class="dance-card" data-dance="A random pub">
+
+            <span class="dance-icon">🎶</span>
+
+            <strong>
+              OPTION 1: A RANDOM PUB
+            </strong>
+
+            <span>
+              Lights, music, crazy dancing and unforgettable memories!
+            </span>
+
+          </button>
+
+          <button class="dance-card" data-dance="A private place">
+
+            <span class="dance-icon">🕯️</span>
+
+            <strong>
+              OPTION 2: A PRIVATE PLACE
+            </strong>
+
+            <span>
+              Just the two of you, romantic music, slow dancing and endless moments.
+            </span>
+
+          </button>
+
+        </div>
+
+        <div class="actions">
+
+          <button class="back-btn" data-back="5">
+            ← Back
+          </button>
+
+          <button class="primary-btn" id="danceNext">
+            FINAL STEP ❤️
+          </button>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- PAGE 7: CONGRATULATIONS -->
+    <section class="page reveal-page" data-page="7">
+
+      <div class="confetti" aria-hidden="true"></div>
+
+      <div class="glass-card">
+
+        <div class="kitty-art small-kitty crown-kitty" aria-hidden="true">
+          😺👑
+        </div>
+
+        <div class="eyebrow">
+          The moment we've been waiting for
+        </div>
+
+        <h1 class="celebrate-title">
+          CONGRATULATIONS!!! 🎉💗
+        </h1>
+
+        <h2>
+          YOU HAVE OFFICIALLY BEEN SELECTED!
+        </h2>
+
+        <h3>
+          To go on a special date with NANDU ❤️
+        </h3>
+
+        <p class="lead">
+          Your answers have been received,
+          your date adventure is waiting,
+          and someone is already excited
+          to spend some quality time with you!
+        </p>
+
+        <p class="magic-line">
+          One girl. One special date.
+          Countless memories. 🥹
+        </p>
+
+        <button class="primary-btn pulse" data-next="8">
+          SEE YOUR DATE PLAN 💌
+        </button>
+
+      </div>
+    </section>
+
+
+    <!-- PAGE 8: FINAL DATE PLAN -->
+    <section class="page" data-page="8">
+
+      <div class="glass-card summary-card" id="summaryCard">
+
+        <div class="kitty-art small-kitty" aria-hidden="true">
+          🐾😽
+        </div>
+
+        <div class="eyebrow">
+          Made for two hearts
+        </div>
+
+        <h1>
+          YOUR DREAM DATE WITH NANDU ❤️
+        </h1>
+
+        <p class="lead">
+          Here's what you've planned!
+        </p>
+
+        <div class="answer-list">
+
+          <div class="answer-row">
+            <span>🎨 Favourite Colour</span>
+            <strong id="summaryColour">—</strong>
+          </div>
+
+          <div class="answer-row">
+            <span>📍 Dream Date Location</span>
+            <strong id="summaryLocation">—</strong>
+          </div>
+
+          <div class="answer-row">
+            <span>📅 Available Day</span>
+            <strong id="summaryDate">—</strong>
+          </div>
+
+          <div class="answer-row">
+            <span>💃 Dancing Preference</span>
+            <strong id="summaryDance">—</strong>
+          </div>
+
+        </div>
+
+        <p class="final-message">
+          Now that you've answered everything,
+          there's just one thing left...
+
+          <br>
+
+          <strong>
+            Get ready for a beautiful day with Nandu. ❤️
+          </strong>
+        </p>
+
+        <div class="screenshot-note">
+          📸 IMPORTANT: Take a screenshot or save this date plan and send it to your boyfriend!
+        </div>
+
+        <button class="primary-btn" id="downloadBtn">
+          SAVE MY DATE PLAN 📸
+        </button>
+
+        <p class="signoff">
+          Can't wait to see you, pretty girl! 💗
+        </p>
+
+        <div class="actions">
+
+          <button class="back-btn" data-back="7">
+            ← Back
+          </button>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Notification message -->
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  </main>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+
+</body>
+</html>

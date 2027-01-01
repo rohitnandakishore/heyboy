@@ -1,0 +1,973 @@
+
+/* =====================================
+   A DATE WITH NANDU ❤️
+   CUTE CAT EDITION 🐱
+===================================== */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --pink: #f8b9cf;
+    --red: #d83b61;
+    --ink: #553344;
+    --muted: #927482;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Poppins', sans-serif;
+    color: var(--ink);
+
+    background:
+        radial-gradient(circle at 15% 15%, #fff 0, transparent 28%),
+        linear-gradient(
+            135deg,
+            #ffe7ef,
+            #f7dff0 52%,
+            #eee6ff
+        );
+
+    overflow-x: hidden;
+}
+
+/* =====================================
+   FLOATING BACKGROUND DECORATIONS
+===================================== */
+
+.ambient {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 0;
+}
+
+.ambient span {
+    position: absolute;
+    font-size: clamp(18px, 3vw, 34px);
+    opacity: 0.4;
+    animation: float 12s ease-in-out infinite;
+}
+
+.ambient span:nth-child(1) {
+    left: 8%;
+    top: 18%;
+}
+
+.ambient span:nth-child(2) {
+    left: 82%;
+    top: 12%;
+    animation-delay: 2s;
+}
+
+.ambient span:nth-child(3) {
+    left: 88%;
+    top: 68%;
+    animation-delay: 4s;
+}
+
+.ambient span:nth-child(4) {
+    left: 16%;
+    top: 78%;
+    animation-delay: 1s;
+}
+
+.ambient span:nth-child(5) {
+    left: 62%;
+    top: 88%;
+    animation-delay: 3s;
+}
+
+.ambient span:nth-child(6) {
+    left: 45%;
+    top: 8%;
+    animation-delay: 5s;
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0) rotate(0);
+    }
+
+    50% {
+        transform: translateY(-24px) rotate(12deg);
+    }
+}
+
+/* =====================================
+   MAIN WEBSITE CONTAINER
+===================================== */
+
+.app-shell {
+    position: relative;
+    z-index: 1;
+
+    min-height: 100vh;
+
+    display: grid;
+    place-items: center;
+
+    padding: 28px 16px;
+}
+
+/* =====================================
+   PAGE TRANSITIONS
+===================================== */
+
+.page {
+    display: none;
+    width: min(760px, 100%);
+
+    animation: enter 0.55s cubic-bezier(.2,.8,.2,1);
+}
+
+.page.active {
+    display: block;
+}
+
+@keyframes enter {
+    from {
+        opacity: 0;
+        transform: translateY(18px) scale(0.98);
+    }
+
+    to {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+/* =====================================
+   GLASS CARD DESIGN
+===================================== */
+
+.glass-card {
+    position: relative;
+    text-align: center;
+
+    padding: clamp(24px, 5vw, 48px);
+
+    border: 1px solid #ffffffbd;
+    border-radius: 30px;
+
+    background: #ffffffc9;
+
+    box-shadow:
+        0 22px 65px #a65c8030,
+        inset 0 1px 0 #fff;
+
+    backdrop-filter: blur(16px);
+    overflow: hidden;
+}
+
+.glass-card::before {
+    content: "";
+
+    position: absolute;
+    inset: 0 0 auto;
+
+    height: 5px;
+
+    background: linear-gradient(
+        90deg,
+        #f4a9c4,
+        #d94d73,
+        #c7b2ef
+    );
+}
+
+/* =====================================
+   HEADINGS AND TEXT
+===================================== */
+
+h1 {
+    font-family: 'Playfair Display', serif;
+
+    font-size: clamp(2rem, 5vw, 3.15rem);
+    line-height: 1.16;
+
+    color: #a72f56;
+
+    margin: 12px 0 18px;
+}
+
+h2 {
+    font-size: clamp(1.05rem, 2.6vw, 1.35rem);
+    line-height: 1.5;
+
+    font-weight: 600;
+
+    margin: 10px auto 24px;
+
+    max-width: 620px;
+}
+
+h3 {
+    color: #a72f56;
+}
+
+.eyebrow {
+    font-size: 0.72rem;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+
+    color: #b56d88;
+    font-weight: 700;
+}
+
+.lead {
+    font-size: 1rem;
+    line-height: 1.85;
+
+    color: #76596a;
+
+    max-width: 600px;
+    margin: 0 auto 22px;
+}
+
+.question-small {
+    font-weight: 600;
+    margin: 25px 0;
+}
+
+.muted,
+.hint {
+    color: var(--muted);
+    font-size: 0.85rem;
+}
+
+/* =====================================
+   CUTE CAT DECORATIONS 🐱
+===================================== */
+
+.kitty-art {
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin: 0 auto 20px;
+
+    color: #b83c67;
+
+    background: linear-gradient(
+        135deg,
+        #ffe0eb,
+        #f1e4ff
+    );
+
+    border: 2px solid #fff;
+    border-radius: 28px;
+
+    box-shadow: 0 10px 28px #b65b7c20;
+
+    text-shadow: 0 5px 12px #d94d7330;
+
+    user-select: none;
+}
+
+.hero-kitty {
+    position: absolute;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    margin: 0;
+
+    border: 0;
+    border-radius: 0;
+
+    background: radial-gradient(
+        circle at 50% 45%,
+        #fff0f6 0,
+        #f9dce9 55%,
+        #f1e7ff 100%
+    );
+
+    font-size: clamp(110px, 22vw, 230px);
+
+    opacity: 0.16;
+    z-index: -1;
+}
+
+.couple-kitty {
+    width: min(310px, 80%);
+    height: 150px;
+
+    font-size: clamp(65px, 12vw, 105px);
+    letter-spacing: 8px;
+}
+
+.small-kitty {
+    width: 110px;
+    height: 82px;
+
+    font-size: 48px;
+
+    border-radius: 24px;
+}
+
+.crown-kitty {
+    background: linear-gradient(
+        135deg,
+        #ffe6a8,
+        #ffe3ef
+    );
+}
+
+.kitty-art::after {
+    content: "♡";
+
+    position: absolute;
+    right: 12px;
+    top: 4px;
+
+    font-size: 22px;
+    color: #e85b86;
+
+    animation: kitty-heart 2s ease-in-out infinite;
+}
+
+.kitty-art:hover {
+    transform: translateY(-3px) rotate(-1deg);
+    transition: transform 0.25s ease;
+}
+
+@keyframes kitty-heart {
+    50% {
+        transform: translateY(-5px) scale(1.15);
+    }
+}
+
+/* =====================================
+   PAGE 1 - LOADING SCREEN
+===================================== */
+
+.loading-page {
+    min-height: 580px;
+
+    display: none;
+    place-items: center;
+}
+
+.loading-page.active {
+    display: grid;
+}
+
+.loading-card {
+    width: min(650px, 100%);
+}
+
+.emoji-loader {
+    display: flex;
+    justify-content: center;
+
+    gap: 13px;
+
+    font-size: clamp(24px, 5vw, 38px);
+
+    margin: 30px 0;
+}
+
+.emoji-loader span {
+    animation: bounce 0.8s ease-in-out infinite alternate;
+}
+
+.emoji-loader span:nth-child(2) {
+    animation-delay: 0.12s;
+}
+
+.emoji-loader span:nth-child(3) {
+    animation-delay: 0.24s;
+}
+
+.emoji-loader span:nth-child(4) {
+    animation-delay: 0.36s;
+}
+
+.emoji-loader span:nth-child(5) {
+    animation-delay: 0.48s;
+}
+
+.emoji-loader span:nth-child(6) {
+    animation-delay: 0.6s;
+}
+
+@keyframes bounce {
+    to {
+        transform: translateY(-13px) rotate(8deg);
+    }
+}
+
+.progress-track {
+    height: 8px;
+
+    background: #f6d9e4;
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    max-width: 360px;
+    margin: 0 auto;
+}
+
+.progress-fill {
+    height: 100%;
+    width: 0;
+
+    background: linear-gradient(
+        90deg,
+        #ee9fbd,
+        #d94770
+    );
+
+    animation: load 4s linear forwards;
+}
+
+@keyframes load {
+    to {
+        width: 100%;
+    }
+}
+
+/* =====================================
+   BUTTONS
+===================================== */
+
+.primary-btn,
+.back-btn,
+.chip,
+.colour-option,
+.dance-card,
+.music-toggle {
+    font-family: 'Poppins', sans-serif;
+
+    font-weight: 600;
+    font-size: 0.9rem;
+
+    cursor: pointer;
+
+    transition: 0.22s ease;
+}
+
+.primary-btn {
+    border: 0;
+    border-radius: 999px;
+
+    padding: 15px 28px;
+
+    color: white;
+
+    background: linear-gradient(
+        110deg,
+        #e75d83,
+        #c82e59
+    );
+
+    box-shadow: 0 10px 24px #d64b713d;
+
+    letter-spacing: 0.03em;
+}
+
+.primary-btn:hover {
+    transform: translateY(-3px);
+
+    box-shadow: 0 14px 28px #d64b7152;
+}
+
+.pulse {
+    animation: pulse 1.8s infinite;
+}
+
+@keyframes pulse {
+    50% {
+        box-shadow:
+            0 0 0 9px #e75d8318,
+            0 10px 24px #d64b713d;
+    }
+}
+
+.back-btn {
+    border: 1px solid #edc6d4;
+
+    background: #fff9;
+    color: #a24d6b;
+
+    padding: 12px 18px;
+
+    border-radius: 999px;
+}
+
+.back-btn:hover {
+    background: white;
+    transform: translateX(-2px);
+}
+
+.actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 14px;
+
+    margin-top: 30px;
+}
+
+/* =====================================
+   PAGE 3 - COLOUR OPTIONS
+===================================== */
+
+.colour-grid {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 11px;
+
+    margin: 20px auto;
+
+    max-width: 570px;
+}
+
+.colour-option {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+
+    gap: 10px;
+
+    border: 1px solid #f0d4df;
+
+    background: #fff9;
+
+    border-radius: 15px;
+
+    padding: 12px;
+
+    color: #684657;
+}
+
+.colour-option i {
+    width: 25px;
+    height: 25px;
+
+    border-radius: 50%;
+
+    background: var(--swatch);
+
+    display: inline-block;
+
+    box-shadow: 0 2px 6px #0001;
+}
+
+.colour-option.selected,
+.dance-card.selected {
+    border: 2px solid #d94770;
+
+    background: #fff0f5;
+
+    box-shadow: 0 5px 18px #d9477020;
+}
+
+/* =====================================
+   TEXT INPUTS
+===================================== */
+
+.text-input {
+    display: block;
+
+    width: min(560px, 100%);
+
+    margin: 20px auto 12px;
+
+    border: 1px solid #e9c6d4;
+
+    border-radius: 15px;
+
+    background: white;
+
+    padding: 16px 18px;
+
+    font: 500 0.95rem 'Poppins', sans-serif;
+
+    color: #563648;
+
+    outline: none;
+
+    box-shadow: 0 5px 16px #9e59700a;
+}
+
+.text-input:focus {
+    border-color: #d94d73;
+
+    box-shadow: 0 0 0 4px #d94d7317;
+}
+
+.hidden {
+    display: none;
+}
+
+/* =====================================
+   PAGE 4 - LOCATION CHIPS
+===================================== */
+
+.chips {
+    display: flex;
+    flex-wrap: wrap;
+
+    justify-content: center;
+
+    gap: 9px;
+}
+
+.chip {
+    border: 1px solid #edcbd8;
+
+    border-radius: 999px;
+
+    padding: 9px 13px;
+
+    background: white;
+
+    color: #8a5369;
+
+    font-size: 0.8rem;
+}
+
+.chip:hover,
+.chip.selected {
+    background: #ffe6ef;
+
+    border-color: #d94d73;
+
+    transform: translateY(-2px);
+}
+
+/* =====================================
+   PAGE 6 - DANCING OPTIONS
+===================================== */
+
+.dance-options {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 16px;
+
+    margin: 25px 0;
+}
+
+.dance-card {
+    min-height: 190px;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 12px;
+
+    padding: 22px;
+
+    border: 1px solid #efcfdb;
+
+    border-radius: 22px;
+
+    background: #fff9;
+
+    color: #684657;
+}
+
+.dance-card:hover {
+    transform: translateY(-4px);
+
+    box-shadow: 0 12px 25px #a65c8020;
+}
+
+.dance-card strong {
+    font-size: 0.86rem;
+    color: #a72f56;
+}
+
+.dance-card span:last-child {
+    font-size: 0.82rem;
+    line-height: 1.65;
+    font-weight: 400;
+}
+
+.dance-icon {
+    font-size: 2.2rem;
+}
+
+/* =====================================
+   PAGE 7 - CONGRATULATIONS
+===================================== */
+
+.celebrate-title {
+    color: #d03963;
+}
+
+.magic-line {
+    font: 700 1.15rem 'Playfair Display', serif;
+
+    color: #b23c60;
+
+    margin: 25px 0;
+}
+
+.confetti {
+    position: absolute;
+    inset: 0;
+
+    pointer-events: none;
+
+    background-image:
+        radial-gradient(#f16c91 2px, transparent 3px),
+        radial-gradient(#b99ae9 2px, transparent 3px),
+        radial-gradient(#f5c75d 2px, transparent 3px);
+
+    background-size:
+        75px 90px,
+        95px 110px,
+        120px 100px;
+
+    animation: confetti 7s linear infinite;
+
+    opacity: 0.55;
+}
+
+@keyframes confetti {
+    to {
+        background-position:
+            0 500px,
+            0 600px,
+            0 450px;
+    }
+}
+
+/* =====================================
+   PAGE 8 - FINAL DATE SUMMARY
+===================================== */
+
+.summary-card {
+    border: 2px solid #f0c2d2;
+}
+
+.answer-list {
+    margin: 25px 0;
+
+    text-align: left;
+
+    border: 1px solid #f0d3de;
+
+    border-radius: 18px;
+
+    overflow: hidden;
+
+    background: #fff9;
+}
+
+.answer-row {
+    display: flex;
+
+    justify-content: space-between;
+
+    gap: 20px;
+
+    padding: 15px 18px;
+
+    border-bottom: 1px solid #f5e3e9;
+
+    font-size: 0.86rem;
+}
+
+.answer-row:last-child {
+    border: 0;
+}
+
+.answer-row span {
+    color: #916579;
+}
+
+.answer-row strong {
+    text-align: right;
+    color: #a72f56;
+}
+
+.final-message {
+    line-height: 1.9;
+    color: #79596b;
+}
+
+.screenshot-note {
+    background: #fff0f5;
+
+    border: 1px dashed #dc7996;
+
+    padding: 14px;
+
+    border-radius: 14px;
+
+    color: #a33d60;
+
+    font-size: 0.82rem;
+
+    margin: 20px 0;
+}
+
+.signoff {
+    font: 700 1.15rem 'Playfair Display', serif;
+
+    color: #b23c60;
+
+    margin: 20px 0 0;
+}
+
+/* =====================================
+   MUSIC BUTTON
+===================================== */
+
+.music-toggle {
+    position: fixed;
+
+    z-index: 5;
+
+    right: 18px;
+    bottom: 18px;
+
+    width: 48px;
+    height: 48px;
+
+    border: 1px solid white;
+
+    background: #d94770;
+
+    color: white;
+
+    border-radius: 50%;
+
+    font-size: 1.35rem;
+
+    box-shadow: 0 8px 22px #a83e603d;
+}
+
+.music-toggle.playing {
+    background: #8e6bb9;
+}
+
+/* =====================================
+   TOAST NOTIFICATIONS
+===================================== */
+
+.toast {
+    position: fixed;
+
+    z-index: 10;
+
+    left: 50%;
+    bottom: 24px;
+
+    transform: translate(-50%, 20px);
+
+    opacity: 0;
+
+    pointer-events: none;
+
+    background: #59384a;
+
+    color: white;
+
+    border-radius: 999px;
+
+    padding: 12px 19px;
+
+    font-size: 0.83rem;
+
+    box-shadow: 0 8px 25px #57344940;
+
+    transition: 0.25s;
+
+    max-width: 90vw;
+
+    text-align: center;
+}
+
+.toast.show {
+    opacity: 1;
+
+    transform: translate(-50%, 0);
+}
+
+/* =====================================
+   MOBILE RESPONSIVENESS
+===================================== */
+
+@media (max-width: 560px) {
+
+    .app-shell {
+        padding: 18px 12px;
+    }
+
+    .glass-card {
+        border-radius: 24px;
+
+        padding: 27px 19px;
+    }
+
+    .colour-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .dance-options {
+        grid-template-columns: 1fr;
+    }
+
+    .dance-card {
+        min-height: 155px;
+    }
+
+    .answer-row {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .answer-row strong {
+        text-align: left;
+    }
+
+    .actions {
+        margin-top: 24px;
+    }
+
+    .primary-btn {
+        padding: 13px 20px;
+        font-size: 0.8rem;
+    }
+
+    .loading-page {
+        min-height: 520px;
+    }
+}
+
+/* =====================================
+   REDUCED MOTION ACCESSIBILITY
+===================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+    }
+
+}
